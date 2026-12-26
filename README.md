@@ -4,7 +4,7 @@ Practical C# and .NET notes
 ## Learning modules
 
 - [01 — C# language fundamentals](01-csharp-fundamentals/README.md) — completed first brush-up; topic-wise notes and active-recall questions.
-- Value types, reference types and memory — upcoming.
+- [02 — Memory fundamentals](02-memory-fundamentals/README.md) — completed; value/reference types, stack, heap, boxing and argument passing.
 - OOP, collections, generics, LINQ and advanced C# — upcoming.
 
 ## Related repository
