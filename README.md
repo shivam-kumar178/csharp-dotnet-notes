@@ -5,7 +5,8 @@ Practical C# and .NET notes
 
 - [01 — C# language fundamentals](01-csharp-fundamentals/README.md) — completed first brush-up; topic-wise notes and active-recall questions.
 - [02 — Memory fundamentals](02-memory-fundamentals/README.md) — completed; value/reference types, stack, heap, boxing and argument passing.
-- OOP, collections, generics, LINQ and advanced C# — upcoming.
+- [03 — Object-oriented programming](03-object-oriented-programming/README.md) — completed; OOP, advanced class features, records and equality.
+- SOLID principles, collections, generics, LINQ and advanced C# — upcoming.
 
 ## Related repository
 
