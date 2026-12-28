@@ -8,7 +8,8 @@ Practical C# and .NET notes
 - [03 — Object-oriented programming](03-object-oriented-programming/README.md) — completed; OOP, advanced class features, records and equality.
 - 04 — Collections — paused after Dictionary; notes pending.
 - [05 — Generics](05-generics/README.md) — fundamentals recorded; advanced variance pending.
-- LINQ, delegates, reflection, exceptions and async — upcoming.
+- [06 — LINQ](06-linq/README.md) — execution model, operators and provider fundamentals; advanced expression trees pending.
+- Delegates, reflection, exceptions and async — upcoming.
 - [SOLID principles](https://github.com/shivam-kumar178/software-architecture-notes/tree/main/01-solid-principles) — initial pass in architecture notes; advanced review pending.
 
 ## Related repository
